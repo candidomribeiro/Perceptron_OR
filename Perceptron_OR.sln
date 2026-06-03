@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Perceptron_OR", "Perceptron_OR.fsproj", "{1AA946A3-4345-49C3-ACB6-020D218B765E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1AA946A3-4345-49C3-ACB6-020D218B765E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AA946A3-4345-49C3-ACB6-020D218B765E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AA946A3-4345-49C3-ACB6-020D218B765E}.Debug|x64.ActiveCfg = Debug|x64
+		{1AA946A3-4345-49C3-ACB6-020D218B765E}.Debug|x64.Build.0 = Debug|x64
+		{1AA946A3-4345-49C3-ACB6-020D218B765E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AA946A3-4345-49C3-ACB6-020D218B765E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AA946A3-4345-49C3-ACB6-020D218B765E}.Release|x64.ActiveCfg = Release|x64
+		{1AA946A3-4345-49C3-ACB6-020D218B765E}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B9FB0D3-D9DB-4611-86B2-DF577319A0FD}
+	EndGlobalSection
+EndGlobal
